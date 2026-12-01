@@ -699,8 +699,7 @@ class MainActivity : android.app.Activity() {
         }
         heroCopy.addView(heroBadge, matchWrap(dp(10)))
         heroCopy.addView(TextView(this).apply {
-            text = "اقرأ المانهوا
-بلغتك أنت."
+            text = "اقرأ المانهوا\nبلغتك أنت."
             textSize = 26f
             setLineSpacing(dp(2).toFloat(), 1f)
             typeface = Typeface.create("sans-serif-black", Typeface.BOLD)
